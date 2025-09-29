@@ -1,18 +1,13 @@
 <html>
   <body>
     <div id="app"></div>
-    <script type="text/javascript">
-      // Select the div with id 'app'
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script type="text/jsx">
       const app = document.getElementById('app');
-      // Create a new h1 element:
-      const header = document.createElement('h1');
-      // Create a new text node for the h1 element:
-      const text = 'Develop. Preview. Ship. 🚀';
-      const headerText = document.createTextNode(text);
-      // Append the text node to the h1 element:
-      header.appendChild(headerText);
-      // Append the h1 element to the div with id 'app':
-      app.appendChild(header);
+      const root = ReactDOM.createRoot(app);
+      root.render(<h1>Develop. Preview. Ship. 🚀</h1>);
     </script>
   </body>
 </html>
